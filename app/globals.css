@@ -2598,6 +2598,7 @@ html:not(.dark) .site-footer .social-icon {
   display: inline-block;
   animation: heroSlideIn .55s cubic-bezier(.22,1,.36,1) backwards;
   white-space: pre;
+font-family: 'Poppins', sans-serif;
 }
 
 @keyframes carouselProgress {
