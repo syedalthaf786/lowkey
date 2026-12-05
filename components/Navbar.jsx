@@ -20,7 +20,7 @@ export default function Navbar({ menuOpen, setMenuOpen, searchOpen, setSearchOpe
   "data-safe-area-sticky-top": true,
   style: {
     position: "sticky",
-    top: 0,
+    top: 5,
     zIndex: 9999,
     width: "100%",
   },
