@@ -7,8 +7,6 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:3000.
-
 ## Where the original code lives
 
 - `app/layout.tsx` — Next.js root layout and metadata
