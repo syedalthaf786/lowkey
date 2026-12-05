@@ -3002,7 +3002,5 @@ html:not(.dark) .site-footer .social-icon {
     gap: 2rem;
   }
 }
-.header{
-  top:var(--safe-area-inset-top) 0px;
-}
+
 
